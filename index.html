@@ -1,0 +1,2263 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ritesh Jaydeep Patil | Portfolio - Full Stack, ML & Data Analyst</title>
+
+  <!-- Meta SEO -->
+  <meta name="description"
+    content="Portfolio of Ritesh Jaydeep Patil. Final-year Computer Science B.Tech student, Full Stack Developer, AI/ML Engineer, and Data Analyst building intelligent digital experiences.">
+  <meta name="keywords"
+    content="Ritesh Jaydeep Patil, Software Engineer, Data Analyst, Full Stack Developer, AI/ML, Power BI, React, Flask, Python, Walchand Institute of Technology">
+  <meta name="author" content="Ritesh Jaydeep Patil">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css?v=20261205">
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cyber: {
+              bg: '#030712',
+              card: 'rgba(15, 23, 42, 0.45)',
+              border: 'rgba(255, 255, 255, 0.06)',
+              cyan: '#00F0FF',
+              purple: '#9D4EDD',
+              pink: '#FF007F',
+              slate: '#f1f5f9',
+              muted: '#94a3b8'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+            mono: ['Fira Code', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-cyber-bg text-slate-100 antialiased font-sans selection:bg-cyan-500/30 selection:text-cyan-200">
+
+  <!-- Glow effects -->
+  <div class="glow-grid"></div>
+  <div class="mouse-glow"></div>
+  <div class="bg-bubble-1"></div>
+  <div class="bg-bubble-2"></div>
+
+
+
+  <!-- Navigation Bar -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass-panel border-b border-cyber-border py-4 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center space-x-2 group">
+        <div
+          class="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-500 to-purple-600 flex items-center justify-center font-display font-extrabold text-white text-base shadow-[0_0_15px_rgba(0,240,255,0.4)]">
+          R
+        </div>
+        <span
+          class="font-display font-bold text-lg tracking-wider text-white group-hover:text-cyan-400 transition-colors">
+          RITESH<span class="text-cyan-400">.dev</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <div class="hidden md:flex items-center space-x-1 lg:space-x-2">
+        <a href="#about"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">About</a>
+        <a href="#skills"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Skills</a>
+        <a href="#experience"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Experience</a>
+        <a href="#projects"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Project
+          Work</a>
+        <a href="#analytics"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Analytics</a>
+        <a href="#why-hire"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Why
+          Hire Me</a>
+        <a href="#education"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Credentials</a>
+        <a href="#contact"
+          class="nav-link px-3 py-1.5 text-sm font-medium text-slate-400 hover:text-cyan-400 border-b-2 border-transparent transition-all">Contact</a>
+      </div>
+
+      <!-- Quick Resume CTA -->
+      <div class="hidden md:block">
+        <a href="Ritesh_Patil_Resume.pdf" target="_blank" rel="noopener noreferrer"
+          class="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-500/30 text-cyan-400 hover:border-cyan-400 hover:bg-cyan-500/20 shadow-[0_0_15px_rgba(0,240,255,0.1)] transition-all font-mono text-xs font-semibold tracking-wide flex items-center gap-1.5"
+          title="Open Resume PDF in New Tab">
+          <i class="fa-solid fa-file-pdf text-red-400"></i>Get Resume
+        </a>
+      </div>
+
+      <!-- Mobile Navigation Hamburger -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-400 hover:text-cyan-400 focus:outline-none"
+        aria-label="Toggle Navigation Menu">
+        <i class="fa-solid fa-bars-staggered text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu"
+      class="hidden md:hidden absolute top-full left-0 w-full bg-slate-950/95 backdrop-blur-xl border-b border-cyber-border py-6 flex-col space-y-4 px-6">
+      <a href="#about" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">About</a>
+      <a href="#skills" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Skills</a>
+      <a href="#experience" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Experience</a>
+      <a href="#projects" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Project Work</a>
+      <a href="#analytics" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Analytics</a>
+      <a href="#why-hire" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Why Hire Me</a>
+      <a href="#education" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Credentials</a>
+      <a href="#contact" class="text-slate-400 hover:text-cyan-400 text-base font-medium py-1">Contact</a>
+      <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
+        <a href="Ritesh_Patil_Resume.pdf" target="_blank" rel="noopener noreferrer"
+          class="flex-1 text-center block px-4 py-2.5 rounded-lg bg-cyan-500/10 border border-cyan-500/40 text-cyan-400 font-mono text-xs font-semibold">
+          <i class="fa-solid fa-file-pdf mr-2 text-red-400"></i>Get Resume
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen pt-32 pb-20 px-6 flex items-center relative overflow-hidden">
+    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+      <!-- Text details column -->
+      <div class="lg:col-span-7 flex flex-col space-y-6">
+        <!-- Floating Role Badge -->
+        <div
+          class="inline-flex items-center space-x-2 bg-cyan-950/30 border border-cyan-500/30 px-3 py-1.5 rounded-full w-fit animate-float shadow-[0_0_15px_rgba(0,240,255,0.08)]">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span class="text-cyan-400 text-xs font-mono font-medium tracking-wider uppercase">Open to
+            Opportunities</span>
+        </div>
+
+        <!-- Name Title -->
+        <div class="space-y-2">
+          <p class="font-mono text-sm tracking-widest text-purple-400 font-medium">HI, MY NAME IS</p>
+          <h1
+            class="font-display font-extrabold text-5xl sm:text-6xl xl:text-7xl tracking-tight text-white leading-none">
+            Ritesh Patil
+          </h1>
+          <h2 class="font-display font-semibold text-2xl sm:text-3xl text-slate-400 mt-2">
+            I am a <span id="typewriter-text"
+              class="text-cyan-400 font-mono font-bold border-r-2 border-cyan-400 pr-1"></span>
+          </h2>
+        </div>
+
+        <!-- Subheading Pitch -->
+        <p class="text-base sm:text-lg text-slate-400 max-w-xl leading-relaxed">
+          A B.Tech Computer Science student specializing in <span class="text-white font-medium">Full Stack Web
+            Development</span>, building robust architectures, deploying fine-tuned NLP neural networks, and engineering
+          data structures. Focused on creating functional products backed by analytical intelligence.
+        </p>
+
+        <!-- Home Stats Counters Grid -->
+        <div class="grid grid-cols-2 gap-6 max-w-xs pt-2 font-mono text-left">
+          <div class="border-l-2 border-cyan-400 pl-3">
+            <div class="stat-counter text-xl sm:text-2xl font-bold text-white font-display" data-target="5"
+              data-suffix="+">0</div>
+            <div class="text-[9px] sm:text-[10px] text-slate-500 uppercase tracking-widest mt-0.5">Projects Built</div>
+          </div>
+          <div class="border-l-2 border-purple-500 pl-3">
+            <div class="stat-counter text-xl sm:text-2xl font-bold text-white font-display" data-target="2"
+              data-suffix="">0</div>
+            <div class="text-[9px] sm:text-[10px] text-slate-500 uppercase tracking-widest mt-0.5">AI Models Trained
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#projects"
+            class="px-6 py-3 rounded-lg bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-white font-medium text-sm transition-all duration-300 shadow-[0_0_20px_rgba(0,240,255,0.35)] hover:shadow-[0_0_25px_rgba(0,240,255,0.5)] transform hover:-translate-y-0.5">
+            Explore Work
+          </a>
+          <a href="Ritesh_Patil_Resume.pdf" target="_blank" rel="noopener noreferrer"
+            class="px-6 py-3 rounded-lg bg-slate-900/60 hover:bg-slate-800 border border-slate-800 hover:border-cyan-500/40 text-slate-300 hover:text-white font-medium text-sm transition-all duration-300 flex items-center gap-2">
+            <i class="fa-solid fa-file-pdf text-red-400"></i>Get Resume
+          </a>
+        </div>
+
+        <!-- Quick Contacts & Socials -->
+        <div class="flex flex-wrap items-center gap-4 pt-4 border-t border-slate-900/50 mt-4">
+          <div class="flex items-center space-x-4">
+            <a href="https://github.com/Ritesh045" target="_blank"
+              class="text-slate-400 hover:text-white transition-colors text-xl" title="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/ritesh-patil-aa782a259" target="_blank"
+              class="text-slate-400 hover:text-cyan-400 transition-colors text-xl" title="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:riteshpatil000777@gmail.com"
+              class="text-slate-400 hover:text-cyan-400 transition-colors text-xl" title="Email Ritesh">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+
+          <button id="copy-email-btn"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono text-cyan-400 hover:text-white hover:border-cyan-500/50 transition-all cursor-pointer shadow-sm"
+            title="Copy Email Address">
+            <i class="fa-regular fa-copy"></i> <span id="copy-email-text">Copy Email</span>
+          </button>
+
+          <span class="w-px h-5 bg-slate-800 hidden sm:inline-block"></span>
+
+          <span class="text-xs text-slate-400 font-mono flex items-center">
+            <i class="fa-solid fa-location-dot text-cyan-400 mr-1.5"></i>Sangli, MH, India
+          </span>
+        </div>
+      </div>
+
+      <!-- Visual Terminal / Constellation column -->
+      <div class="lg:col-span-5 relative w-full flex justify-center">
+        <!-- Interactive Terminal Card -->
+        <div
+          class="w-full max-w-md glass-panel rounded-xl overflow-hidden shadow-2xl border border-cyber-border scale-95 sm:scale-100">
+          <!-- Terminal Header -->
+          <div class="bg-slate-900/80 px-4 py-3 flex items-center justify-between border-b border-cyber-border">
+            <div class="flex items-center space-x-2">
+              <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-green-500/80"></span>
+            </div>
+            <span class="text-xs font-mono text-slate-500">ritesh@developer: ~</span>
+            <span class="w-4"></span>
+          </div>
+
+          <!-- Terminal Content -->
+          <div class="p-6 font-mono text-xs text-slate-300 space-y-4">
+            <div>
+              <p class="text-slate-500">// Fetching background profile...</p>
+              <p class="text-purple-400">$ <span class="text-slate-300">curl -s https://ritesh.dev/profile.json</span>
+              </p>
+            </div>
+            <div
+              class="bg-slate-950/60 p-4 rounded-lg border border-slate-900/80 text-emerald-400/90 leading-relaxed overflow-x-auto">
+              <pre>{
+  <span class="text-cyan-400">"candidate"</span>: "Ritesh J. Patil",
+  <span class="text-cyan-400">"education"</span>: "B.Tech CSE (2022-2026)",
+  <span class="text-cyan-400">"institute"</span>: "Walchand Institute of Technology",
+  <span class="text-cyan-400">"core_skills"</span>: [
+    "Full Stack", "Web Developer", "Data Analytics", "AI/ML"
+  ],
+  <span class="text-cyan-400">"internships"</span>: [
+    "QJPR Group", "Shamgar Software Solutions"
+  ]
+}</pre>
+            </div>
+            <div>
+              <p class="text-purple-400">$ <span class="text-slate-300">npm run test:capabilities</span></p>
+              <p class="text-yellow-400">⚡ Analyzing developer profiles... </p>
+              <p class="text-cyan-400">✓ Front & Back End Pipeline Ready.</p>
+              <p class="text-cyan-400">✓ Data Pipelines & Dashboards Cleaned.</p>
+              <p class="text-cyan-400">✓ Predictive Recommendations Verified.</p>
+            </div>
+            <div class="flex justify-between items-center pt-2 border-t border-slate-900">
+              <span class="text-[10px] text-slate-600">Active Session: SSH-2.0</span>
+              <span class="text-[10px] text-emerald-500 animate-pulse">● LIVE METRICS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative background glow behind terminal -->
+        <div
+          class="absolute -inset-4 rounded-xl bg-gradient-to-tr from-cyan-500/10 to-purple-600/10 blur-2xl -z-10 opacity-70">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="py-24 px-6 relative border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          About <span class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Me</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          Understanding my engineering values, domain crossovers, and academic journey.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left: Glowing Photo Placeholder Card -->
+        <div class="lg:col-span-5 flex justify-center reveal-item">
+          <div class="relative group">
+            <div
+              class="absolute -inset-1.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-purple-600 blur opacity-40 group-hover:opacity-70 transition duration-1000 group-hover:duration-200">
+            </div>
+
+            <div
+              class="relative w-72 h-80 sm:w-80 sm:h-96 rounded-2xl bg-slate-950 border border-slate-800 p-6 flex flex-col justify-between overflow-hidden">
+              <!-- Visual Graphic element representing developer blueprint -->
+              <div class="absolute top-0 right-0 p-4 opacity-5">
+                <i class="fa-solid fa-code text-9xl"></i>
+              </div>
+
+              <div class="flex justify-between items-start">
+                <span class="text-xs font-mono text-cyan-400 font-semibold uppercase tracking-wider">Software
+                  Architect</span>
+                <i class="fa-solid fa-microchip text-slate-600 text-lg"></i>
+              </div>
+
+              <!-- Digital Portrait Placeholder -->
+              <div class="my-auto text-center space-y-4">
+                <div
+                  class="w-24 h-24 rounded-full bg-gradient-to-tr from-cyan-500 to-purple-600 mx-auto flex items-center justify-center shadow-lg">
+                  <i class="fa-solid fa-user-tie text-white text-4xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg text-white">Ritesh J. Patil</h3>
+                  <p class="text-xs text-slate-400 font-mono mt-1">Sangli, Maharashtra, India</p>
+                </div>
+              </div>
+
+              <div
+                class="border-t border-slate-900 pt-4 flex justify-between items-center text-xs font-mono text-slate-400">
+                <span>WIT Student</span>
+                <span class="text-cyan-400">Batch 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Story Details -->
+        <div class="lg:col-span-7 space-y-6 reveal-item">
+          <h3 class="font-display font-bold text-2xl text-white">
+            Bridging Software Development & Data Intelligence
+          </h3>
+          <p class="text-slate-300 leading-relaxed">
+            I am a final-year B.Tech student in Computer Science & Engineering at the <span
+              class="text-white font-medium">Walchand Institute of Technology (WIT)</span>. My academic and project
+            experience centers on combining software development with analytics, enabling me to build products that are
+            both technically robust and business-focused.
+          </p>
+          <p class="text-slate-300 leading-relaxed">
+            My development work ranges from full-stack platforms using <span class="text-cyan-400">React, Flask, and
+              MongoDB</span> to deploying machine learning systems using content filtering and similarity vectors. On
+            the analytics side, I specialize in building reporting pipelines and interactive dashboards in <span
+              class="text-purple-400">Power BI and Excel</span> to extract clear insights from raw metrics.
+          </p>
+
+          <!-- Core Value Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+            <div
+              class="p-4 bg-slate-900/40 rounded-xl border border-slate-800/80 hover:border-cyan-500/30 transition-all">
+              <div class="text-cyan-400 text-lg mb-2"><i class="fa-solid fa-laptop-code"></i></div>
+              <h4 class="font-display font-semibold text-sm text-white">Development</h4>
+              <p class="text-xs text-slate-400 mt-1">Full stack applications, APIs, and modern frontends.</p>
+            </div>
+
+            <div
+              class="p-4 bg-slate-900/40 rounded-xl border border-slate-800/80 hover:border-cyan-500/30 transition-all">
+              <div class="text-purple-400 text-lg mb-2"><i class="fa-solid fa-chart-line"></i></div>
+              <h4 class="font-display font-semibold text-sm text-white">Analytics</h4>
+              <p class="text-xs text-slate-400 mt-1">Data modeling, Power BI reports, and ETL.</p>
+            </div>
+
+            <div
+              class="p-4 bg-slate-900/40 rounded-xl border border-slate-800/80 hover:border-cyan-500/30 transition-all">
+              <div class="text-cyan-400 text-lg mb-2"><i class="fa-solid fa-brain"></i></div>
+              <h4 class="font-display font-semibold text-sm text-white">AI / ML</h4>
+              <p class="text-xs text-slate-400 mt-1">NLP classifiers, vectors, and recommendation logic.</p>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-4 text-xs font-mono text-slate-400">
+            <span class="bg-slate-900 px-3 py-1 rounded border border-slate-800"><strong
+                class="text-white">Email:</strong> riteshpatil000777@gmail.com</span>
+            <span class="bg-slate-900 px-3 py-1 rounded border border-slate-800"><strong
+                class="text-white">Phone:</strong> +91 7262030315</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Grid Section -->
+  <section id="skills" class="py-24 px-6 relative bg-slate-950/20 border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Technical <span
+            class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Skills</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          A structured breakdown of technologies, tools, and analytical systems I use.
+        </p>
+      </div>
+
+      <!-- Skills Switcher Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mb-12 max-w-3xl mx-auto reveal-item">
+        <button data-skill-category="programming"
+          class="skill-tab-btn px-4 py-2 text-xs font-semibold rounded-lg border border-cyan-400 text-cyan-400 bg-cyan-950/20 transition-all font-mono">
+          <i class="fa-solid fa-code mr-1"></i> Core / Langs
+        </button>
+        <button data-skill-category="frontend"
+          class="skill-tab-btn px-4 py-2 text-xs font-semibold rounded-lg border border-slate-800 text-slate-400 hover:border-slate-700 transition-all font-mono">
+          <i class="fa-solid fa-cubes mr-1"></i> Frontend
+        </button>
+        <button data-skill-category="backend"
+          class="skill-tab-btn px-4 py-2 text-xs font-semibold rounded-lg border border-slate-800 text-slate-400 hover:border-slate-700 transition-all font-mono">
+          <i class="fa-solid fa-server mr-1"></i> Backend
+        </button>
+        <button data-skill-category="analytics"
+          class="skill-tab-btn px-4 py-2 text-xs font-semibold rounded-lg border border-slate-800 text-slate-400 hover:border-slate-700 transition-all font-mono">
+          <i class="fa-solid fa-server mr-1"></i> Data Engineering & Viz
+        </button>
+        <button data-skill-category="aiml"
+          class="skill-tab-btn px-4 py-2 text-xs font-semibold rounded-lg border border-slate-800 text-slate-400 hover:border-slate-700 transition-all font-mono">
+          <i class="fa-solid fa-robot mr-1"></i> AI / ML
+        </button>
+        <button data-skill-category="tools"
+          class="skill-tab-btn px-4 py-2 text-xs font-semibold rounded-lg border border-slate-800 text-slate-400 hover:border-slate-700 transition-all font-mono">
+          <i class="fa-solid fa-toolbox mr-1"></i> Tools
+        </button>
+      </div>
+
+      <!-- Skills Display Area -->
+      <div class="max-w-5xl mx-auto reveal-item">
+
+        <!-- Tab 1: Programming / Core -->
+        <div id="skill-grid-programming" class="skill-grid-content grid grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Python -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-yellow-400"><i
+                class="fa-brands fa-python"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Python</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">ML & Automation</p>
+            </div>
+          </div>
+          <!-- C -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-cyan-400 font-bold font-mono">
+              C</div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">C Programming</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Data Structures</p>
+            </div>
+          </div>
+          <!-- JavaScript -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-yellow-300"><i
+                class="fa-brands fa-square-js"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">JavaScript</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">App Interactions</p>
+            </div>
+          </div>
+          <!-- SQL -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-emerald-400"><i
+                class="fa-solid fa-database"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">SQL / MySQL</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Database Queries</p>
+            </div>
+          </div>
+          <!-- HTML5 -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-orange-500"><i
+                class="fa-brands fa-html5"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">HTML5</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Structure markup</p>
+            </div>
+          </div>
+          <!-- CSS3 -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-blue-500"><i
+                class="fa-brands fa-css3-alt"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">CSS3</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Responsive Styles</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Frontend -->
+        <div id="skill-grid-frontend" class="skill-grid-content hidden grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- React -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-cyan-400"><i
+                class="fa-brands fa-react"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">React</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">SPA Interfaces</p>
+            </div>
+          </div>
+          <!-- Angular -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-red-500"><i
+                class="fa-brands fa-angular"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Angular</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Components & Forms</p>
+            </div>
+          </div>
+          <!-- Bootstrap -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-purple-500"><i
+                class="fa-brands fa-bootstrap"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Bootstrap</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Grid Layouts</p>
+            </div>
+          </div>
+          <!-- Tailwind CSS -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-cyan-500"><i
+                class="fa-brands fa-css3-alt"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Tailwind CSS</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Utility Classes</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Backend -->
+        <div id="skill-grid-backend" class="skill-grid-content hidden grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- MySQL -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-blue-500"><i
+                class="fa-solid fa-database"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">MySQL</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Relational Databases & SQL</p>
+            </div>
+          </div>
+          <!-- Flask -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-slate-400"><i
+                class="fa-solid fa-server"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Flask</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Python Microservices</p>
+            </div>
+          </div>
+          <!-- REST APIs -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-yellow-400"><i
+                class="fa-solid fa-network-wired"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">REST APIs</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Endpoint Routing</p>
+            </div>
+          </div>
+          <!-- MongoDB -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-emerald-500"><i
+                class="fa-solid fa-database"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">MongoDB</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">NoSQL Documents</p>
+            </div>
+          </div>
+          <!-- Firebase -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-yellow-500"><i
+                class="fa-solid fa-fire"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Firebase</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Auth & Storage</p>
+            </div>
+          </div>
+          <!-- JWT -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-amber-400"><i
+                class="fa-solid fa-key"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">JWT</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Token Authentication</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Data Engineering & Viz -->
+        <div id="skill-grid-analytics" class="skill-grid-content hidden grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Power BI -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-yellow-400"><i
+                class="fa-solid fa-chart-pie"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Power BI</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">BI Dashboards & Reports</p>
+            </div>
+          </div>
+          <!-- DAX & Power Query -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-amber-500"><i
+                class="fa-solid fa-calculator"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">DAX & Power Query</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Custom Metrics & M-Code</p>
+            </div>
+          </div>
+          <!-- Tableau -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-blue-400"><i
+                class="fa-solid fa-chart-line"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Tableau</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Visual Storytelling</p>
+            </div>
+          </div>
+          <!-- Advanced Excel -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-emerald-500"><i
+                class="fa-solid fa-file-excel"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Advanced Excel</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Pivot Tables & Modeling</p>
+            </div>
+          </div>
+          <!-- Data Cleaning & Wrangling -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-cyan-400"><i
+                class="fa-solid fa-filter"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Data Cleaning</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Automated Preprocessing</p>
+            </div>
+          </div>
+          <!-- Data Mining -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-purple-400"><i
+                class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Data Mining</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Pattern & Trend Analytics</p>
+            </div>
+          </div>
+          <!-- Feature Engineering -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-teal-400"><i
+                class="fa-solid fa-sliders"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Feature Engineering</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Model Input Optimization</p>
+            </div>
+          </div>
+          <!-- ETL Pipelines -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-emerald-400"><i
+                class="fa-solid fa-arrows-split-up-and-left"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">ETL Pipelines</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Data Ingestion & Schemas</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: AI / ML -->
+        <div id="skill-grid-aiml" class="skill-grid-content hidden grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Computer Vision -->
+          <button type="button" id="open-cv-lab-btn" aria-expanded="false" aria-controls="cv-lab-modal"
+            title="Click to open interactive Computer Vision demo"
+            class="p-5 glass-panel rounded-xl flex items-center justify-between space-x-3 text-left border border-cyan-500/25 hover:border-cyan-400/70 hover:-translate-y-0.5 transition-all cursor-pointer group">
+            <div class="flex items-center space-x-4 min-w-0">
+              <div
+                class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-cyan-400 shrink-0">
+                <i class="fa-solid fa-camera"></i></div>
+              <div class="min-w-0">
+                <h4 class="font-display font-bold text-sm text-white group-hover:text-cyan-400 transition-colors">
+                  Computer Vision</h4>
+                <p class="text-xs text-slate-400 font-mono mt-0.5">OpenCV <span class="text-cyan-400/80">&bull;
+                    Interactive</span></p>
+              </div>
+            </div>
+            <i
+              class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-cyan-400 transition-colors shrink-0"></i>
+          </button>
+          <!-- Model Training -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-emerald-400"><i
+                class="fa-solid fa-gears"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Model Training</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">ML Model Training & Evaluation</p>
+            </div>
+          </div>
+          <!-- EDA (Exploratory Data Analysis) -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-amber-400"><i
+                class="fa-solid fa-chart-pie"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">EDA</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Exploratory Data Analysis</p>
+            </div>
+          </div>
+          <!-- Data Annotation -->
+          <button type="button" id="open-annotation-lab-btn" aria-expanded="false" aria-controls="annotation-lab-modal"
+            title="Click to open interactive Data Annotation & Segmentation studio"
+            class="p-5 glass-panel rounded-xl flex items-center justify-between space-x-3 text-left border border-purple-500/25 hover:border-purple-400/70 hover:-translate-y-0.5 transition-all cursor-pointer group">
+            <div class="flex items-center space-x-4 min-w-0">
+              <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-purple-400 shrink-0"><i
+                  class="fa-solid fa-tags"></i></div>
+              <div class="min-w-0">
+                <h4 class="font-display font-bold text-sm text-white group-hover:text-purple-400 transition-colors">Data Annotation</h4>
+                <p class="text-xs text-slate-400 font-mono mt-0.5">Labeling <span class="text-purple-400/80">&bull; Interactive</span></p>
+              </div>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-purple-400 transition-colors shrink-0"></i>
+          </button>
+          <!-- Hyperparameter Tuning -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-pink-400"><i
+                class="fa-solid fa-sliders"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Hyperparameter Tuning</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Model Optimization</p>
+            </div>
+          </div>
+          <!-- Machine Learning -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-blue-400"><i
+                class="fa-solid fa-brain"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Machine Learning</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Predictive Models & Logic</p>
+            </div>
+          </div>
+          <!-- Scikit-learn -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-orange-400"><i
+                class="fa-solid fa-layer-group"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Scikit-learn</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">ML Frameworks & Trees</p>
+            </div>
+          </div>
+          <!-- Data Pipelines -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-teal-400"><i
+                class="fa-solid fa-arrows-split-up-and-left"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Data Preprocessing</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Pipeline Engineering</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 6: Tools -->
+        <div id="skill-grid-tools" class="skill-grid-content hidden grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Git -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-orange-500"><i
+                class="fa-brands fa-git-alt"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Git</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Version Control</p>
+            </div>
+          </div>
+          <!-- GitHub -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-white"><i
+                class="fa-brands fa-github"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">GitHub</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Source Repositories</p>
+            </div>
+          </div>
+          <!-- VS Code -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-blue-500"><i
+                class="fa-solid fa-laptop-code"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">VS Code</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">Primary IDE</p>
+            </div>
+          </div>
+          <!-- Postman -->
+          <div class="p-5 glass-panel rounded-xl flex items-center space-x-4">
+            <div class="w-10 h-10 rounded-lg bg-slate-900 flex items-center justify-center text-xl text-orange-400"><i
+                class="fa-solid fa-envelope-open-text"></i></div>
+            <div>
+              <h4 class="font-display font-bold text-sm text-white">Postman</h4>
+              <p class="text-xs text-slate-400 font-mono mt-0.5">API Verification</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Training Section -->
+  <section id="experience" class="py-24 px-6 relative border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Experience & <span
+            class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Training</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          Industry exposure, practical training, and continuous technical growth.
+        </p>
+      </div>
+
+      <div class="max-w-4xl mx-auto relative pl-6 border-l border-slate-800 reveal-item">
+
+        <!-- Experience Item 1: Microsoft & SAP TechSaksham Training -->
+        <div class="relative mb-12">
+          <!-- Timeline point icon -->
+          <div
+            class="absolute -left-[37px] top-1.5 w-6 h-6 rounded-full bg-slate-950 border-2 border-purple-500 flex items-center justify-center text-purple-400 text-xs shadow-[0_0_10px_rgba(157,78,221,0.4)]">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl relative overflow-hidden transition-all duration-300">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
+              <div>
+                <h3 class="font-display font-bold text-xl text-white">Microsoft & SAP TechSaksham Training</h3>
+                <p class="text-purple-400 text-sm font-semibold">TechSaksham Program · IR4.0 Technologies</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1 rounded bg-slate-900 border border-slate-800 text-slate-400 text-xs font-mono">
+                  2025
+                </span>
+                <button type="button"
+                  data-cert-src="Reference Photos/Ritesh Jaydeep Patil_Foundation course on IR4.0 Technologies_ (1)-1.png"
+                  data-cert-title="Microsoft & SAP TechSaksham - Foundation Course on IR4.0 Technologies Certificate"
+                  class="view-cert-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-purple-950/60 hover:bg-purple-900/80 border border-purple-700/50 text-purple-400 text-xs font-mono font-bold transition-all shadow-[0_0_10px_rgba(157,78,221,0.25)] hover:shadow-[0_0_16px_rgba(157,78,221,0.45)] transform hover:-translate-y-0.5 cursor-pointer"
+                  title="View Training Certificate Fullscreen">
+                  <i class="fa-solid fa-certificate"></i> View Certificate
+                </button>
+              </div>
+            </div>
+
+            <p class="text-slate-300 text-sm mb-4 leading-relaxed">
+              Completed an intensive industry-led syllabus focused on equipping CS candidates with software engineering,
+              AI/ML foundations, and Industry 4.0 technology capabilities.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-3 bg-slate-900/50 rounded-lg border border-slate-850">
+                <h4 class="font-display font-semibold text-xs text-white">Programming Foundations</h4>
+                <p class="text-[11px] text-slate-400 mt-1 font-mono">Shell Scripting, Linux workflows & Advanced Python
+                  script optimization.</p>
+              </div>
+              <div class="p-3 bg-slate-900/50 rounded-lg border border-slate-850">
+                <h4 class="font-display font-semibold text-xs text-white">Data Systems & BI</h4>
+                <p class="text-[11px] text-slate-400 mt-1 font-mono">Database Management Systems, query performance, and
+                  analytics transformations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 2: Shamgar Software Solutions -->
+        <div class="relative mb-12">
+          <!-- Timeline point icon -->
+          <div
+            class="absolute -left-[37px] top-1.5 w-6 h-6 rounded-full bg-slate-950 border-2 border-cyan-400 flex items-center justify-center text-cyan-400 text-xs shadow-[0_0_10px_rgba(0,240,255,0.4)]">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl relative overflow-hidden transition-all duration-300">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
+              <div>
+                <h3 class="font-display font-bold text-xl text-white">AI/ML Engineer Intern</h3>
+                <p class="text-cyan-400 text-sm font-semibold">Shamgar Software Solutions</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1 rounded bg-slate-900 border border-slate-800 text-slate-400 text-xs font-mono">
+                  13 Nov 2025 - 13 Apr 2026
+                </span>
+                <button type="button" data-cert-src="Reference Photos/SHAMGHAR.png"
+                  data-cert-title="Shamgar Software Solutions - AI/ML Engineer Certificate"
+                  class="view-cert-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-cyan-950/60 hover:bg-cyan-900/80 border border-cyan-700/50 text-cyan-400 text-xs font-mono font-bold transition-all shadow-[0_0_10px_rgba(0,240,255,0.25)] hover:shadow-[0_0_16px_rgba(0,240,255,0.45)] transform hover:-translate-y-0.5 cursor-pointer"
+                  title="View Internship Certificate Fullscreen">
+                  <i class="fa-solid fa-certificate"></i> View Certificate
+                </button>
+              </div>
+            </div>
+
+            <p class="text-slate-300 text-sm mb-4 leading-relaxed">
+              Successfully completed AI/ML engineering internship constructing predictive models, data aggregation
+              pipelines, and machine learning features.
+            </p>
+
+            <ul class="space-y-2 text-xs text-slate-400 font-mono mb-4">
+              <li class="flex items-start"><span class="text-cyan-400 mr-2">✦</span> Collaborated on dataset
+                preprocessing, feature extraction, and machine learning model development.</li>
+              <li class="flex items-start"><span class="text-cyan-400 mr-2">✦</span> Evaluated prediction logic,
+                similarity matrices, and content recommendation models.</li>
+              <li class="flex items-start"><span class="text-cyan-400 mr-2">✦</span> Deployed model endpoints and
+                integrated APIs with frontend production systems.</li>
+            </ul>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Python</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Scikit-Learn</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Data
+                Modeling</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">AI/ML
+                Engineering</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 3: QJPR Group -->
+        <div class="relative mb-12">
+          <!-- Timeline point icon -->
+          <div
+            class="absolute -left-[37px] top-1.5 w-6 h-6 rounded-full bg-slate-950 border-2 border-emerald-400 flex items-center justify-center text-emerald-400 text-xs shadow-[0_0_10px_rgba(16,185,129,0.4)]">
+            <i class="fa-solid fa-code"></i>
+          </div>
+
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl relative overflow-hidden transition-all duration-300">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
+              <div>
+                <h3 class="font-display font-bold text-xl text-white">Web Developer Intern</h3>
+                <p class="text-emerald-400 text-sm font-semibold">QJPR Group, Sangli</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1 rounded bg-slate-900 border border-slate-800 text-slate-400 text-xs font-mono">
+                  11 June 2026 - 11 July 2026
+                </span>
+                <button type="button" data-cert-src="Reference Photos/QJPR.png"
+                  data-cert-title="QJPR Group - Experience Certificate"
+                  class="view-cert-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-emerald-950/60 hover:bg-emerald-900/80 border border-emerald-700/50 text-emerald-400 text-xs font-mono font-bold transition-all shadow-[0_0_10px_rgba(16,185,129,0.25)] hover:shadow-[0_0_16px_rgba(16,185,129,0.45)] transform hover:-translate-y-0.5 cursor-pointer"
+                  title="View Experience Certificate Fullscreen">
+                  <i class="fa-solid fa-certificate"></i> View Certificate
+                </button>
+              </div>
+            </div>
+
+            <p class="text-slate-300 text-sm mb-4 leading-relaxed">
+              Actively involved in the development and maintenance of live web applications and websites under the
+              technical team's guidance. Worked on MySQL database queries, responsive UI layout modules, and web
+              applications.
+            </p>
+
+            <ul class="space-y-2 text-xs text-slate-400 font-mono mb-4">
+              <li class="flex items-start"><span class="text-emerald-400 mr-2">✦</span> Designed and developed core web
+                application modules utilizing React, Angular, JavaScript, and Bootstrap.</li>
+              <li class="flex items-start"><span class="text-emerald-400 mr-2">✦</span> Debugged, tested, and optimized
+                database queries with MySQL to improve application speed and reliability.</li>
+              <li class="flex items-start"><span class="text-emerald-400 mr-2">✦</span> Maintained coding standards,
+                project timelines, and confidential company data security practices.</li>
+            </ul>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">React</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Angular</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">JavaScript</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">MySQL</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">HTML5
+                / CSS3</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 4: Innover Systems (Ongoing) -->
+        <div class="relative">
+          <!-- Timeline point icon -->
+          <div
+            class="absolute -left-[37px] top-1.5 w-6 h-6 rounded-full bg-slate-950 border-2 border-amber-400 flex items-center justify-center text-amber-400 text-xs shadow-[0_0_10px_rgba(245,158,11,0.4)]">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+
+          <div
+            class="glass-panel p-6 sm:p-8 rounded-2xl relative overflow-hidden transition-all duration-300 border border-amber-500/30">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="font-display font-bold text-xl text-white">AI/ML Intern</h3>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-amber-950 border border-amber-500/50 text-amber-400 text-[10px] font-mono font-bold uppercase tracking-wider animate-pulse flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Ongoing
+                  </span>
+                </div>
+                <p class="text-amber-400 text-sm font-semibold mt-0.5">Innover Systems</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span
+                  class="px-3 py-1 rounded bg-slate-900 border border-slate-800 text-amber-400 text-xs font-mono font-semibold">
+                  20 July 2026 - Present
+                </span>
+              </div>
+            </div>
+
+            <p class="text-slate-300 text-sm mb-4 leading-relaxed">
+              Developing applied AI/ML pipelines spanning real-time object tracking, Optical Character Recognition (OCR),
+              Retrieval-Augmented Generation (RAG), and local LLM inference powered by Ollama models.
+            </p>
+
+            <ul class="space-y-2 text-xs text-slate-400 font-mono mb-4">
+              <li class="flex items-start"><span class="text-amber-400 mr-2">✦</span> Engineered computer vision and
+                real-time object tracking workflows alongside image annotation and preprocessing using OpenCV.</li>
+              <li class="flex items-start"><span class="text-amber-400 mr-2">✦</span> Built automated OCR pipelines to
+                extract, clean, and structure text from documents and visual frames for downstream AI tasks.</li>
+              <li class="flex items-start"><span class="text-amber-400 mr-2">✦</span> Designed Retrieval-Augmented
+                Generation (RAG) architectures combining vector search with local Ollama models for context-aware
+                question answering and inference.</li>
+            </ul>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-amber-400 border border-slate-850">Object Tracking</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-amber-400 border border-slate-850">OCR</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-amber-400 border border-slate-850">RAG</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-amber-400 border border-slate-850">Ollama LLMs</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">OpenCV</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Data Annotation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Software & Full-Stack Development Projects Section -->
+  <section id="projects" class="py-24 px-6 relative bg-slate-950/20 border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Project <span class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Work</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          Production-style full stack builds, API interfaces, and NLP integration applications.
+        </p>
+      </div>
+
+      <!-- Development Projects Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto reveal-item">
+
+        <!-- Project 1: AI-Powered Blog Platform -->
+        <div data-project-id="blog-platform"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-cyan-950/40 text-cyan-400 border border-cyan-800/40 px-2 py-0.5 rounded">Full
+                Stack + NLP</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-code text-sm"></i>
+                <i class="fa-solid fa-brain text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">AI-Powered
+              Blog Platform</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Full-stack blogging network that integrates deep-learning spam classification and automatic text
+              suggestion engines into publishing loops.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">React</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Flask</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">MongoDB</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">BERT
+                NLP</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045" target="_blank"
+              class="text-xs font-mono text-slate-400 hover:text-white transition-colors" title="GitHub Code"><i
+                class="fa-brands fa-github mr-1"></i> Code</a>
+            <span
+              class="text-[10px] font-mono text-slate-600 border border-slate-800 px-2 py-0.5 rounded cursor-not-allowed select-none"
+              title="Not deployed yet"><i class="fa-solid fa-lock mr-1 opacity-50"></i>Live</span>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 2: Movie Recommendation System -->
+        <div data-project-id="movie-recommender"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-purple-950/40 text-purple-400 border border-purple-800/40 px-2 py-0.5 rounded">Machine
+                Learning</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-robot text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">Movie
+              Recommendation System</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              An ML-based recommendation engine deploying TF-IDF vector matrix computations to calculate content
+              matching algorithms.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Python</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Scikit-Learn</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Streamlit</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Pandas</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045" target="_blank"
+              class="text-xs font-mono text-slate-400 hover:text-white transition-colors" title="GitHub Code"><i
+                class="fa-brands fa-github mr-1"></i> Code</a>
+            <span
+              class="text-[10px] font-mono text-slate-600 border border-slate-800 px-2 py-0.5 rounded cursor-not-allowed select-none"
+              title="Not deployed yet"><i class="fa-solid fa-lock mr-1 opacity-50"></i>Live</span>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 3: FairDeal AI -->
+        <div data-project-id="fairdeal-ai"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('Reference Photos/fairdeal_ai_bg_final.png') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-cyan-950/40 text-cyan-400 border border-cyan-800/40 px-2 py-0.5 rounded">AI
+                Commerce</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-calculator text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">FairDeal
+              AI Negotiator</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Automated chatbot bidding assistant analyzing buyer/seller variables dynamically to reach transaction
+              equilibrium rules.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">HTML5</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Tailwind</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Flask</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Python</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045/fairdeal" target="_blank" rel="noopener noreferrer"
+              class="text-xs font-mono text-slate-400 hover:text-white transition-colors" title="GitHub Code"><i
+                class="fa-brands fa-github mr-1"></i> Code</a>
+            <span
+              class="text-[10px] font-mono text-slate-600 border border-slate-800 px-2 py-0.5 rounded cursor-not-allowed select-none"
+              title="Not deployed yet"><i class="fa-solid fa-lock mr-1 opacity-50"></i>Live</span>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 4: Job Portal UI Concept -->
+        <div data-project-id="career-portal-ui"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-pink-950/40 text-pink-400 border border-pink-800/40 px-2 py-0.5 rounded">Interface
+                Concept</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-cubes text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">Modern
+              Career Portal UI</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              A responsive, multi-step job registration form system styled to reduce layout churn.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">HTML5</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Tailwind
+                CSS</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Vanilla
+                JS</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045" target="_blank"
+              class="text-xs font-mono text-slate-400 hover:text-white transition-colors" title="GitHub Code"><i
+                class="fa-brands fa-github mr-1"></i> Code</a>
+            <span
+              class="text-[10px] font-mono text-slate-600 border border-slate-800 px-2 py-0.5 rounded cursor-not-allowed select-none"
+              title="Not deployed yet"><i class="fa-solid fa-lock mr-1 opacity-50"></i>Live</span>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 5: Lumière Hotel Website -->
+        <div data-project-id="lumiere-hotel"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.55), rgba(3, 7, 18, 0.75)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-amber-950/40 text-amber-400 border border-amber-800/40 px-2 py-0.5 rounded">Web
+                Design · Hospitality</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-hotel text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">Lumière
+              Hotel Website</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              A premium, fully responsive luxury hotel website with cinematic hero, room booking UI, amenities showcase,
+              and gallery — deployed live on Netlify.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="stack-tag text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-800 hover:border-amber-500/40 hover:text-amber-300 transition-all duration-300 cursor-default">Python</span>
+              <span
+                class="stack-tag text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-800 hover:border-amber-500/40 hover:text-amber-300 transition-all duration-300 cursor-default">Flask</span>
+              <span
+                class="stack-tag text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-800 hover:border-amber-500/40 hover:text-amber-300 transition-all duration-300 cursor-default">JWT</span>
+              <span
+                class="stack-tag text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-800 hover:border-amber-500/40 hover:text-amber-300 transition-all duration-300 cursor-default">React</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045/Hotel-Website-" target="_blank" rel="noopener noreferrer"
+              class="text-xs font-mono text-slate-400 hover:text-white transition-colors" title="GitHub Code"><i
+                class="fa-brands fa-github mr-1"></i> Code</a>
+            <a href="https://lumiere-hotel-website.netlify.app/" target="_blank"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-mono text-xs font-bold tracking-wide transition-all duration-300 shadow-[0_0_12px_rgba(16,185,129,0.3)] hover:shadow-[0_0_20px_rgba(16,185,129,0.5)] transform hover:-translate-y-0.5"
+              title="Open Live Website">Live ↗</a>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 6: HatchDream Academy -->
+        <div data-project-id="hatch-dream"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.55), rgba(3, 7, 18, 0.75)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-emerald-950/40 text-emerald-400 border border-emerald-800/40 px-2 py-0.5 rounded">Frontend
+                Engineering · Education</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-graduation-cap text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">HatchDream
+              Academy</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Sangli's trusted coaching institute platform for JEE, NEET, and Board prep. Built with an interactive
+              course directory, student diagnostic quiz, and a modern glassmorphic interface.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">HTML5</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">CSS3</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Tailwind
+                CSS</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Vanilla
+                JS</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://hatch-dream.vercel.app/" target="_blank"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-mono text-xs font-bold tracking-wide transition-all duration-300 shadow-[0_0_12px_rgba(16,185,129,0.3)] hover:shadow-[0_0_20px_rgba(16,185,129,0.5)] transform hover:-translate-y-0.5"
+              title="Open Live Website">Live ↗</a>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Data Engineering & Analytics Section -->
+  <section id="analytics" class="py-24 px-6 relative border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Data Engineering & <span
+            class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Analytics
+            Dashboards</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          Business intelligence transformations, data modeling, KPI tracking, and interactive dashboards.
+        </p>
+      </div>
+
+      <!-- Analytics Projects Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto reveal-item">
+
+        <!-- Project 1: Madhav E-Commerce Sales Dashboard -->
+        <div data-project-id="sales-dashboard"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-emerald-950/40 text-emerald-400 border border-emerald-800/40 px-2 py-0.5 rounded">BI
+                & Analytics</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-chart-line text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">E-Commerce
+              Sales Dashboard</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Business intelligence layout transform using DAX calculations to show KPIs, transaction volumes, and
+              performance analytics.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Power
+                BI</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">DAX</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">KPI</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045/PowerBI-Dashboards" target="_blank" rel="noopener noreferrer"
+              class="text-xs font-mono text-slate-400 hover:text-white transition-colors" title="GitHub Code"><i
+                class="fa-brands fa-github mr-1"></i> Code</a>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 2: OTT Prime Video Analytics -->
+        <div data-project-id="prime-dashboard"
+          class="project-card glass-panel hover-card-glow rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group"
+          style="background: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('Reference Photos/prime_video_bg_final.png') no-repeat center/cover;">
+          <div class="p-6 space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-[10px] font-mono font-semibold bg-emerald-950/40 text-emerald-400 border border-emerald-800/40 px-2 py-0.5 rounded">BI
+                & Analytics</span>
+              <div class="flex space-x-2 text-slate-500">
+                <i class="fa-solid fa-chart-pie text-sm"></i>
+              </div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cyan-400 transition-colors">Prime
+              Video Analysis</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Catalog analysis mapping film rating densities, regional release years, and genre categories
+              distributions.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">Power
+                BI</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">DAX</span>
+              <span
+                class="text-[10px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400 border border-slate-850">KPI</span>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-slate-900/50">
+            <a href="https://github.com/Ritesh045/Prime-Video-Content-Analytics" target="_blank"
+              rel="noopener noreferrer" class="text-xs font-mono text-slate-400 hover:text-white transition-colors"
+              title="GitHub Code"><i class="fa-brands fa-github mr-1"></i> Code</a>
+            <button
+              class="view-project-details text-xs font-mono font-bold text-cyan-400 hover:text-cyan-300 transition-colors">View
+              Details <i class="fa-solid fa-arrow-right-long ml-1"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Hire Me / Value Proposition Section -->
+  <section id="why-hire" class="py-24 px-6 relative border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Why <span class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Hire Me</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          Highlighting the specific crossover value I bring to software and engineering teams.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto reveal-item">
+
+        <!-- Value 1 -->
+        <div
+          class="p-6 sm:p-8 glass-panel rounded-2xl border border-cyber-border space-y-4 hover:border-cyan-500/30 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-lg bg-cyan-950/50 border border-cyan-800/50 flex items-center justify-center text-cyan-400 text-lg">
+            <i class="fa-solid fa-shuffle"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Development + Analytics Crossover</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            I don't just build systems in isolation; I build features aligned with metrics. My double focus in
+            full-stack architecture and Power BI data transformation means I can manage core APIs and configure the
+            telemetry panels needed to audit them.
+          </p>
+        </div>
+
+        <!-- Value 2 -->
+        <div
+          class="p-6 sm:p-8 glass-panel rounded-2xl border border-cyber-border space-y-4 hover:border-purple-500/30 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-lg bg-purple-950/50 border border-purple-800/50 flex items-center justify-center text-purple-400 text-lg">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Practical AI/ML Integration</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Instead of treating AI/ML as theoretical code on a local script, I embed classification models directly into
+            applications. I have built recommendation models using distance matrices and NLP filters, serving them via
+            Streamlit and Python.
+          </p>
+        </div>
+
+        <!-- Value 3 -->
+        <div
+          class="p-6 sm:p-8 glass-panel rounded-2xl border border-cyber-border space-y-4 hover:border-cyan-500/30 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-lg bg-cyan-950/50 border border-cyan-800/50 flex items-center justify-center text-cyan-400 text-lg">
+            <i class="fa-solid fa-arrows-spin"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Curious & Fast Learner</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            As a final-year student, I prioritize learning speed. I have secured certifications in Google Cloud and
+            Agile methodologies to align my coding tasks with team development workflows from day one.
+          </p>
+        </div>
+
+        <!-- Value 4 -->
+        <div
+          class="p-6 sm:p-8 glass-panel rounded-2xl border border-cyber-border space-y-4 hover:border-purple-500/30 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-lg bg-purple-950/50 border border-purple-800/50 flex items-center justify-center text-purple-400 text-lg">
+            <i class="fa-solid fa-clipboard-check"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Recruiter Ready & Technical</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            I value code quality, clean comments, and documented features. I organize workflows using repositories and
+            structured code, maintaining a professional mindset fit for fast-paced development environments.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Credentials Section -->
+  <section id="education" class="py-24 px-6 relative bg-slate-950/20 border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Left: Education -->
+        <div class="lg:col-span-6 space-y-8 reveal-item">
+          <div>
+            <h2 class="font-display font-extrabold text-3xl text-white">
+              Education
+            </h2>
+            <div class="w-12 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mt-3 rounded-full"></div>
+          </div>
+
+          <div class="space-y-6">
+            <!-- WIT -->
+            <div class="p-6 glass-panel rounded-xl relative overflow-hidden">
+              <span
+                class="absolute top-0 right-0 px-3 py-1 bg-cyan-950/40 text-cyan-400 border-b border-l border-cyan-800/45 text-[10px] font-mono">2022
+                - 2026</span>
+              <h3 class="font-display font-bold text-base text-white">B.Tech in Computer Science Engineering</h3>
+              <p class="text-xs font-semibold text-slate-400 mt-1">Walchand Institute of Technology, Solapur</p>
+              <p class="text-xs font-mono text-cyan-400 mt-2 font-bold flex items-center"><i
+                  class="fa-solid fa-award mr-1.5 text-yellow-400"></i> CGPA: 9.41</p>
+            </div>
+
+            <!-- HSC -->
+            <div class="p-6 glass-panel rounded-xl relative overflow-hidden">
+              <span
+                class="absolute top-0 right-0 px-3 py-1 bg-cyan-950/40 text-cyan-400 border-b border-l border-cyan-800/45 text-[10px] font-mono">2020
+                - 2022</span>
+              <h3 class="font-display font-bold text-base text-white">Higher Secondary Certificate (HSC)</h3>
+              <p class="text-xs font-semibold text-slate-400 mt-1">Appasaheb Birnale Public School, Sangli</p>
+              <p class="text-xs font-mono text-emerald-400 mt-2 font-bold flex items-center"><i
+                  class="fa-solid fa-percent mr-1.5 opacity-80"></i> Score: 72.5%</p>
+            </div>
+
+            <!-- SSC -->
+            <div class="p-6 glass-panel rounded-xl relative overflow-hidden">
+              <span
+                class="absolute top-0 right-0 px-3 py-1 bg-cyan-950/40 text-cyan-400 border-b border-l border-cyan-800/45 text-[10px] font-mono">Completed
+                2020</span>
+              <h3 class="font-display font-bold text-base text-white">Secondary School Certificate (SSC)</h3>
+              <p class="text-xs font-semibold text-slate-400 mt-1">Appasaheb Birnale Public School, Sangli</p>
+              <p class="text-xs font-mono text-emerald-400 mt-2 font-bold flex items-center"><i
+                  class="fa-solid fa-percent mr-1.5 opacity-80"></i> Score: 88%</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Certifications -->
+        <div class="lg:col-span-6 space-y-8 reveal-item">
+          <div>
+            <h2 class="font-display font-extrabold text-3xl text-white">
+              Certifications
+            </h2>
+            <div class="w-12 h-1 bg-gradient-to-r from-purple-400 to-pink-500 mt-3 rounded-full"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+            <!-- Cert 1: Microsoft & SAP TechSaksham -->
+            <button type="button"
+              data-cert-src="Reference Photos/Ritesh Jaydeep Patil_Foundation course on IR4.0 Technologies_ (1)-1.png"
+              data-cert-title="Microsoft & SAP TechSaksham - Foundation Course on IR4.0 Technologies Certificate"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-purple-500/40 hover:border-purple-400 bg-purple-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(157,78,221,0.15)] hover:shadow-[0_0_20px_rgba(157,78,221,0.3)]"
+              title="Click to view certificate">
+              <div class="text-purple-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-solid fa-graduation-cap"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-purple-400 transition-colors">
+                  Microsoft & SAP TechSaksham</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">IR4.0 Technologies Foundation</p>
+              </div>
+            </button>
+
+            <!-- Cert 2: Shamgar AI/ML -->
+            <button type="button" data-cert-src="Reference Photos/SHAMGHAR.png"
+              data-cert-title="Shamgar Software Solutions - AI/ML Engineer Certificate"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-cyan-500/40 hover:border-cyan-400 bg-cyan-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(0,240,255,0.15)] hover:shadow-[0_0_20px_rgba(0,240,255,0.3)]"
+              title="Click to view certificate">
+              <div class="text-cyan-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-solid fa-certificate"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-cyan-400 transition-colors">AI/ML
+                  Engineer</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">Shamgar Software Solutions</p>
+              </div>
+            </button>
+
+            <!-- Cert 3: QJPR Group -->
+            <button type="button" data-cert-src="Reference Photos/QJPR.png"
+              data-cert-title="QJPR Group - Web Developer Certificate"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-emerald-500/40 hover:border-emerald-400 bg-emerald-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(16,185,129,0.15)] hover:shadow-[0_0_20px_rgba(16,185,129,0.3)]"
+              title="Click to view certificate">
+              <div class="text-emerald-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-solid fa-code"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-emerald-400 transition-colors">Web
+                  Developer</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">QJPR Group, Sangli</p>
+              </div>
+            </button>
+
+            <!-- Cert 4: AWS Academy Graduate -->
+            <button type="button"
+              data-cert-src="Reference Photos/AWS_Academy_Graduate___AWS_Academy_Cloud_Foundations_Badge20250421-27-pgekv3-1.png"
+              data-cert-title="AWS Academy Graduate - AWS Academy Cloud Foundations"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-amber-500/40 hover:border-amber-400 bg-amber-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(245,158,11,0.15)] hover:shadow-[0_0_20px_rgba(245,158,11,0.3)]"
+              title="Click to view certificate">
+              <div class="text-amber-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-brands fa-aws"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-amber-400 transition-colors">AWS
+                  Cloud Foundations</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">AWS Academy Graduate</p>
+              </div>
+            </button>
+
+            <!-- Cert 5: DevOps Foundation -->
+            <button type="button" data-cert-src="Reference Photos/Devops FoundationCertification.png"
+              data-cert-title="DevOps Foundation Certificate"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-blue-500/40 hover:border-blue-400 bg-blue-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(59,130,246,0.15)] hover:shadow-[0_0_20px_rgba(59,130,246,0.3)]"
+              title="Click to view certificate">
+              <div class="text-blue-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-solid fa-infinity"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-blue-400 transition-colors">DevOps
+                  Foundation</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">CI/CD & Cloud Workflows</p>
+              </div>
+            </button>
+
+            <!-- Cert 6: Data Science Foundation -->
+            <button type="button" data-cert-src="Reference Photos/Data science and foundation.png"
+              data-cert-title="Data Science Foundation Certificate"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-cyan-500/40 hover:border-cyan-400 bg-cyan-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(0,240,255,0.15)] hover:shadow-[0_0_20px_rgba(0,240,255,0.3)]"
+              title="Click to view certificate">
+              <div class="text-cyan-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-solid fa-brain"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-cyan-400 transition-colors">Data
+                  Science Foundation</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">Statistical Data Modeling</p>
+              </div>
+            </button>
+
+            <!-- Cert 7: Deloitte -->
+            <button type="button" data-cert-src="Reference Photos/Deloitte certificate_page-0001.jpg"
+              data-cert-title="Deloitte Data Analytics Virtual Experience Certificate"
+              class="view-cert-btn text-left p-4 glass-panel rounded-xl flex items-center space-x-3 border border-purple-500/40 hover:border-purple-400 bg-purple-950/20 transition-all cursor-pointer group shadow-[0_0_15px_rgba(157,78,221,0.15)] hover:shadow-[0_0_20px_rgba(157,78,221,0.3)]"
+              title="Click to view certificate">
+              <div class="text-purple-400 text-xl group-hover:scale-110 transition-transform"><i
+                  class="fa-solid fa-chart-simple"></i></div>
+              <div class="flex-1">
+                <h4 class="font-display font-bold text-xs text-white group-hover:text-purple-400 transition-colors">
+                  Deloitte Data Analytics</h4>
+                <p class="text-[10px] text-slate-400 font-mono mt-0.5">Virtual Experience (Forage)</p>
+              </div>
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 px-6 relative border-t border-slate-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal-item">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Contact <span class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Me</span>
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-sm text-slate-400 mt-4 max-w-xl mx-auto">
+          Let's discuss opportunities, projects, or technical integrations.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-5xl mx-auto items-stretch reveal-item">
+
+        <!-- Left: Quick Info Cards -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+          <div class="p-6 glass-panel rounded-2xl space-y-4">
+            <h3 class="font-display font-bold text-lg text-white">Connect Directly</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              If you have roles matching Full-Stack, AI/ML, or Data Analytics, reach out through these channels.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <a href="mailto:riteshpatil000777@gmail.com"
+                class="flex items-center space-x-3 text-slate-300 hover:text-cyan-400 transition-colors text-sm font-mono">
+                <div class="w-8 h-8 rounded-lg bg-slate-900 flex items-center justify-center text-cyan-400"><i
+                    class="fa-solid fa-envelope"></i></div>
+                <span>riteshpatil000777@gmail.com</span>
+              </a>
+
+              <a href="tel:+917262030315"
+                class="flex items-center space-x-3 text-slate-300 hover:text-cyan-400 transition-colors text-sm font-mono">
+                <div class="w-8 h-8 rounded-lg bg-slate-900 flex items-center justify-center text-cyan-400"><i
+                    class="fa-solid fa-phone"></i></div>
+                <span>+91 7262030315</span>
+              </a>
+
+              <div class="flex items-center space-x-3 text-slate-300 text-sm font-mono">
+                <div class="w-8 h-8 rounded-lg bg-slate-900 flex items-center justify-center text-cyan-400"><i
+                    class="fa-solid fa-map-pin"></i></div>
+                <span>Sangli, Maharashtra, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 glass-panel rounded-2xl flex items-center justify-around">
+            <a href="https://github.com/Ritesh045" target="_blank"
+              class="w-12 h-12 rounded-xl bg-slate-900 flex items-center justify-center text-xl text-slate-400 hover:text-white border border-slate-800 hover:border-slate-700 transition-all shadow-md"
+              title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/ritesh-patil-aa782a259" target="_blank"
+              class="w-12 h-12 rounded-xl bg-slate-900 flex items-center justify-center text-xl text-slate-400 hover:text-cyan-400 border border-slate-800 hover:border-cyan-500/30 transition-all shadow-md"
+              title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="mailto:riteshpatil000777@gmail.com?subject=Inquiry from Portfolio"
+              class="w-12 h-12 rounded-xl bg-slate-900 flex items-center justify-center text-xl text-slate-400 hover:text-purple-400 border border-slate-800 hover:border-purple-500/30 transition-all shadow-md"
+              title="Email Quick-link">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Message Form -->
+        <div class="lg:col-span-7">
+          <div class="glass-panel p-8 rounded-2xl border border-cyber-border h-full flex flex-col justify-between">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+              <!-- Web3Forms Config (Key injected dynamically via config.js / env) -->
+              <input type="hidden" name="access_key" id="web3forms-key" value="">
+              <input type="hidden" name="from_name" value="Portfolio Contact Form">
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-name"
+                    class="block text-[10px] font-mono uppercase tracking-wider text-slate-500 mb-1">Full Name</label>
+                  <input type="text" id="form-name" name="name" required
+                    class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-cyan-500/80 transition-colors"
+                    placeholder="Name">
+                </div>
+                <div>
+                  <label for="form-email"
+                    class="block text-[10px] font-mono uppercase tracking-wider text-slate-500 mb-1">Email
+                    Address</label>
+                  <input type="email" id="form-email" name="email" required
+                    class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-cyan-500/80 transition-colors"
+                    placeholder="email@address.com">
+                </div>
+              </div>
+
+              <div>
+                <label for="form-subject"
+                  class="block text-[10px] font-mono uppercase tracking-wider text-slate-500 mb-1">Subject</label>
+                <input type="text" id="form-subject" name="subject" required
+                  class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-cyan-500/80 transition-colors"
+                  placeholder="Inquiry topic">
+              </div>
+
+              <div>
+                <label for="form-message"
+                  class="block text-[10px] font-mono uppercase tracking-wider text-slate-500 mb-1">Message Body</label>
+                <textarea id="form-message" name="message" rows="4" required
+                  class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-cyan-500/80 transition-colors resize-none"
+                  placeholder="Your message details here..."></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full py-3 rounded-lg bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-white font-medium text-xs font-mono uppercase tracking-wider transition-all duration-300 shadow-[0_0_15px_rgba(0,240,255,0.2)] active:scale-95 cursor-pointer">
+                Submit Message
+              </button>
+
+              <div id="form-status" class="hidden text-xs font-mono text-center pt-2"></div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="py-12 border-t border-slate-900/60 bg-slate-950/40">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center space-x-2 group">
+        <div
+          class="w-6 h-6 rounded-md bg-gradient-to-tr from-cyan-500 to-purple-600 flex items-center justify-center font-display font-extrabold text-white text-xs shadow-md">
+          R
+        </div>
+        <span
+          class="font-display font-bold text-sm tracking-wider text-white group-hover:text-cyan-400 transition-colors">
+          RITESH<span class="text-cyan-400">.dev</span>
+        </span>
+      </a>
+
+      <!-- Credits -->
+      <p class="text-xs text-slate-600 font-mono text-center md:text-left">
+        &copy; 2026 Ritesh Jaydeep Patil. All rights reserved. Portfolio designed for recruitment audit.
+      </p>
+
+      <!-- Back to top icon link -->
+      <a href="#hero"
+        class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-500 hover:text-cyan-400 hover:border-cyan-500/30 transition-all"
+        title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+
+    </div>
+  </footer>
+
+  <!-- Project Spotlight Detail Modal -->
+  <div id="project-modal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center px-4 bg-slate-950/80 backdrop-blur-md transition-all duration-300">
+    <div
+      class="w-full max-w-2xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden animate-float">
+
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-slate-950/60 border-b border-slate-850 flex justify-between items-center">
+        <div>
+          <span id="modal-category"
+            class="text-[10px] font-mono text-cyan-400 font-semibold tracking-widest uppercase">Category</span>
+          <h3 id="modal-title" class="font-display font-bold text-xl text-white mt-0.5">Project Title</h3>
+        </div>
+        <button id="modal-close" class="p-1.5 text-slate-400 hover:text-cyan-400 focus:outline-none transition-colors"
+          aria-label="Close Spotlight Modal">
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 md:p-8 space-y-6 max-h-[70vh] overflow-y-auto">
+        <!-- Tagline -->
+        <p id="modal-tagline" class="text-sm font-semibold text-slate-200 leading-relaxed"></p>
+
+        <!-- Tech Stack Pills container -->
+        <div class="space-y-2">
+          <h4 class="text-[10px] font-mono uppercase tracking-wider text-slate-500">Technologies Deployed</h4>
+          <div id="modal-stack" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-slate-850">
+          <!-- Problem context -->
+          <div class="space-y-2">
+            <h4 class="text-[10px] font-mono uppercase tracking-wider text-slate-500"><i
+                class="fa-solid fa-circle-exclamation mr-1.5 text-red-400"></i> The Challenge</h4>
+            <p id="modal-problem" class="text-xs text-slate-400 leading-relaxed"></p>
+          </div>
+          <!-- Solution approach -->
+          <div class="space-y-2">
+            <h4 class="text-[10px] font-mono uppercase tracking-wider text-slate-500"><i
+                class="fa-solid fa-lightbulb mr-1.5 text-emerald-400"></i> Solution & Architecture</h4>
+            <p id="modal-solution" class="text-xs text-slate-400 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Key Outcomes / Metrics list -->
+        <div class="space-y-3 pt-4 border-t border-slate-850">
+          <h4 class="text-[10px] font-mono uppercase tracking-wider text-slate-500"><i
+              class="fa-solid fa-star mr-1.5 text-yellow-400"></i> Key Achievements & Implementations</h4>
+          <ul id="modal-outcomes" class="space-y-2 pl-1"></ul>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 bg-slate-950/60 border-t border-slate-850 flex items-center justify-between">
+        <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer"
+          class="px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 text-slate-300 hover:text-white text-xs font-mono font-bold transition-all">
+          <i class="fa-brands fa-github mr-1.5"></i> Source Code
+        </a>
+        <a id="modal-live" href="#" target="_blank"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 text-xs font-mono font-bold transition-all shadow-[0_0_20px_rgba(16,185,129,0.35)] hover:shadow-[0_0_28px_rgba(16,185,129,0.55)] transform hover:-translate-y-0.5">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Fullscreen Certificate Viewer Modal (Scrollable for maximum readability) -->
+  <div id="cert-fullscreen-modal"
+    class="fixed inset-0 z-[200] hidden items-center justify-center p-0 bg-slate-950/95 backdrop-blur-md transition-all duration-300">
+    <!-- Fixed Top Bar with Title & Close Button -->
+    <div
+      class="fixed top-0 inset-x-0 z-[220] px-4 py-3 bg-slate-950/90 border-b border-slate-800/80 backdrop-blur-lg flex justify-between items-center shadow-xl">
+      <div class="flex items-center space-x-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
+        <h3 id="cert-modal-title" class="font-display font-bold text-xs sm:text-sm text-white tracking-wide">Certificate
+          Preview</h3>
+      </div>
+      <button id="cert-modal-close"
+        class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-900 border border-slate-750 text-slate-300 hover:text-white flex items-center justify-center transition-all active:scale-95 cursor-pointer shadow-md"
+        aria-label="Close Certificate Viewer">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+    </div>
+
+    <!-- Fullscreen Certificate Canvas Container (Fits neatly on screen) -->
+    <div class="w-full h-full pt-16 pb-4 px-3 sm:px-6 flex flex-col items-center justify-center overflow-hidden">
+      <div class="w-full h-full max-h-[83vh] max-w-5xl flex items-center justify-center p-2">
+        <img id="cert-modal-img" src="" alt="Certificate View"
+          class="max-w-full max-h-full object-contain rounded-xl shadow-2xl border border-slate-800 bg-slate-900" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Back-To-Top Button -->
+  <button id="back-to-top"
+    class="fixed bottom-6 right-6 z-[95] hidden w-11 h-11 rounded-full bg-slate-900/90 border border-cyan-500/50 text-cyan-400 hover:text-white hover:border-cyan-400 hover:bg-slate-800 flex items-center justify-center transition-all duration-300 shadow-[0_0_20px_rgba(0,240,255,0.3)] hover:scale-110 active:scale-95 cursor-pointer"
+    aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up text-lg"></i>
+  </button>
+
+  <!-- Toast Notification Popup -->
+  <div id="toast-notification"
+    class="fixed bottom-6 left-6 z-[150] hidden items-center space-x-3 px-4 py-3 rounded-xl bg-slate-900/95 border border-cyan-500/40 text-white shadow-2xl backdrop-blur-lg transform translate-y-10 opacity-0 transition-all duration-300">
+    <i class="fa-solid fa-circle-check text-cyan-400 text-lg"></i>
+    <span id="toast-message" class="text-xs font-mono font-medium">Notification message</span>
+  </div>
+
+  <!-- Fullscreen Resume PDF Viewer Modal -->
+  <div id="resume-modal"
+    class="fixed inset-0 z-[200] hidden items-center justify-center p-0 bg-slate-950/95 backdrop-blur-md transition-all duration-300">
+    <div
+      class="fixed top-0 inset-x-0 z-[220] px-4 py-3 bg-slate-950/90 border-b border-slate-800/80 backdrop-blur-lg flex justify-between items-center shadow-xl">
+      <div class="flex items-center space-x-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
+        <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wide">Ritesh Jaydeep Patil - Resume
+        </h3>
+      </div>
+      <button id="resume-modal-close"
+        class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-750 text-slate-300 hover:text-white flex items-center justify-center transition-all active:scale-95 cursor-pointer"
+        aria-label="Close Resume Viewer">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+    </div>
+    <div class="w-full h-full pt-16 pb-4 px-2 sm:px-6 flex items-center justify-center overflow-hidden">
+      <iframe src="Ritesh_Patil_Resume.pdf"
+        class="w-full h-full max-w-5xl rounded-xl shadow-2xl border border-slate-800 bg-slate-900"></iframe>
+    </div>
+  </div>
+
+  <!-- Computer Vision & OpenCV Interactive Modal -->
+  <div id="cv-lab-modal"
+    class="fixed inset-0 z-[150] hidden items-center justify-center p-3 sm:p-5 bg-slate-950/90 overflow-y-auto">
+    <div id="cv-lab-panel"
+      class="w-full max-w-5xl my-auto bg-[#070d1a] rounded-2xl border border-slate-800 overflow-hidden shadow-2xl">
+      <!-- Clean Modal Header -->
+      <div class="px-5 py-3.5 bg-slate-950/80 border-b border-slate-800/80 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div
+            class="w-9 h-9 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-cyan-400">
+            <i class="fa-solid fa-camera"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2.5">
+              <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-tight">Computer Vision</h3>
+              <span
+                class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-slate-900 text-cyan-400 border border-cyan-500/25">OpenCV</span>
+            </div>
+            <p class="text-[11px] text-slate-400 font-mono">Interactive vision pipeline &mdash; Person, Car, Dog &amp;
+              Road scenario</p>
+          </div>
+        </div>
+        <button type="button" id="close-cv-lab-btn"
+          class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 text-slate-400 hover:text-white flex items-center justify-center cursor-pointer transition-all"
+          aria-label="Close Computer Vision Modal">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 sm:p-5 space-y-4">
+        <!-- Capability Tabs (Clean Pill Bar) -->
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Computer Vision Capabilities">
+          <button type="button" data-cv-mode="detection"
+            class="cv-mode-btn active px-3.5 py-2 rounded-xl border border-cyan-400 bg-cyan-950/30 text-xs font-mono font-medium text-white flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-vector-square text-cyan-400"></i>
+            <span>Object Detection</span>
+          </button>
+
+          <button type="button" data-cv-mode="tracking"
+            class="cv-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-crosshairs text-purple-400"></i>
+            <span>Object Tracking</span>
+          </button>
+
+          <button type="button" data-cv-mode="edges"
+            class="cv-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-road text-emerald-400"></i>
+            <span>Edge &amp; Lane</span>
+          </button>
+
+          <button type="button" data-cv-mode="pose"
+            class="cv-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-person-walking text-pink-400"></i>
+            <span>Pose Estimation</span>
+          </button>
+
+          <button type="button" data-cv-mode="segmentation"
+            class="cv-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-layer-group text-amber-400"></i>
+            <span>Segmentation</span>
+          </button>
+
+          <button type="button" data-cv-mode="features"
+            class="cv-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-expand text-sky-400"></i>
+            <span>Face &amp; Features</span>
+          </button>
+        </div>
+
+        <!-- Viewport Frame + Minimalist Controls -->
+        <div class="rounded-xl border border-slate-800 overflow-hidden bg-[#101620]">
+          <div
+            class="px-4 py-2.5 bg-slate-900/90 border-b border-slate-800/80 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span id="cv-hud-mode"
+                class="px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-semibold">
+                OBJECT DETECTION
+              </span>
+              <span id="cv-hud-fps" class="text-emerald-400">60 FPS &bull; 18.2 ms</span>
+              <span id="cv-hud-counts" class="text-slate-400 hidden sm:inline">Detections: 4</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <label for="cv-conf-slider" class="flex items-center gap-2 text-slate-300">
+                <span class="text-[11px] text-slate-400">Conf &ge;</span>
+                <input id="cv-conf-slider" type="range" min="0.50" max="0.96" step="0.01" value="0.70"
+                  class="w-20 sm:w-24 accent-cyan-400 cursor-pointer" />
+                <span id="cv-conf-value" class="text-cyan-400 w-9 text-right">0.70</span>
+              </label>
+
+              <button type="button" id="cv-rescan-btn"
+                class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 cursor-pointer transition-all">
+                <i class="fa-solid fa-rotate-right mr-1 text-cyan-400"></i> Re-Scan
+              </button>
+
+              <button type="button" id="cv-play-pause-btn"
+                class="px-2.5 py-1 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-300 cursor-pointer transition-all">
+                <i class="fa-solid fa-pause mr-1"></i> Pause
+              </button>
+            </div>
+          </div>
+
+          <canvas id="cv-demo-canvas" width="960" height="390" class="w-full h-auto block select-none"></canvas>
+        </div>
+
+        <!-- Balanced Bottom Info & Pipeline Card -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+          <div
+            class="lg:col-span-7 p-4 rounded-xl bg-slate-900/55 border border-slate-800/80 flex flex-col justify-between gap-2.5">
+            <div>
+              <h4 id="cv-info-title" class="font-display font-bold text-sm sm:text-base text-white">
+                Real-Time Multi-Class Object Detection (YOLO / OpenCV DNN)
+              </h4>
+              <p id="cv-info-desc" class="text-xs text-slate-300 leading-relaxed mt-1">
+                Detects pedestrians, vehicles, and animals frame-by-frame by running a neural forward pass, filtering
+                overlapping predictions via Non-Maximum Suppression (NMS), and drawing labeled bounding boxes with
+                confidence scores.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5 pt-1">
+              <span class="text-[10px] font-mono uppercase tracking-wider text-slate-500 mr-1">Classes:</span>
+              <span
+                class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/25 text-[11px] font-mono text-sky-300">person</span>
+              <span
+                class="px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/25 text-[11px] font-mono text-emerald-300">car</span>
+              <span
+                class="px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/25 text-[11px] font-mono text-amber-300">dog</span>
+              <span
+                class="px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/25 text-[11px] font-mono text-purple-300">road</span>
+            </div>
+          </div>
+
+          <div
+            class="lg:col-span-5 p-3.5 rounded-xl bg-slate-950/90 border border-slate-800/80 font-mono text-[11px] overflow-x-auto">
+            <div class="flex items-center justify-between text-[10px] text-slate-500 mb-1.5">
+              <span>OPENCV PIPELINE</span>
+              <span id="cv-pipeline-badge" class="text-cyan-400">cv2.dnn</span>
+            </div>
+            <pre id="cv-code-snippet" class="text-cyan-200/90 leading-relaxed whitespace-pre-wrap"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Data Annotation & Segmentation Studio Modal -->
+  <div id="annotation-lab-modal"
+    class="fixed inset-0 z-[150] hidden items-center justify-center p-3 sm:p-5 bg-slate-950/90 overflow-y-auto">
+    <div id="annotation-lab-panel"
+      class="w-full max-w-5xl my-auto bg-[#070d1a] rounded-2xl border border-slate-800 overflow-hidden shadow-2xl">
+      <!-- Header -->
+      <div
+        class="px-5 py-3.5 bg-slate-950/80 border-b border-slate-800/80 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div
+            class="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/25 flex items-center justify-center text-purple-400">
+            <i class="fa-solid fa-tags"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2.5">
+              <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-tight">Data Annotation Studio</h3>
+              <span
+                class="px-2 py-0.5 text-[10px] font-mono rounded-full bg-slate-900 text-purple-400 border border-purple-500/25">Bounding Box &amp; Segmentation</span>
+            </div>
+            <p class="text-[11px] text-slate-400 font-mono">Explore labeling approaches, compare Bounding Box vs. Segmentation, or draw labels on the canvas</p>
+          </div>
+        </div>
+        <button type="button" id="close-anno-lab-btn"
+          class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 text-slate-400 hover:text-white flex items-center justify-center cursor-pointer transition-all"
+          aria-label="Close Data Annotation Modal">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="p-4 sm:p-5 space-y-4">
+        <!-- Approach Selector Tabs -->
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Annotation Approaches">
+          <button type="button" data-anno-mode="bbox"
+            class="anno-mode-btn active px-3.5 py-2 rounded-xl border border-purple-400 bg-purple-950/30 text-xs font-mono font-medium text-white flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-regular fa-square text-purple-400"></i>
+            <span>Bounding Box</span>
+          </button>
+
+          <button type="button" data-anno-mode="polygon"
+            class="anno-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-draw-polygon text-cyan-400"></i>
+            <span>Polygon Segmentation</span>
+          </button>
+
+          <button type="button" data-anno-mode="compare"
+            class="anno-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-code-compare text-emerald-400"></i>
+            <span>Box vs. Segmentation</span>
+          </button>
+
+          <button type="button" data-anno-mode="instance"
+            class="anno-mode-btn px-3.5 py-2 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-slate-700 text-xs font-mono font-medium text-slate-300 flex items-center gap-2 transition-all cursor-pointer">
+            <i class="fa-solid fa-layer-group text-amber-400"></i>
+            <span>Instance Segmentation</span>
+          </button>
+        </div>
+
+        <!-- Interactive Canvas Container -->
+        <div class="rounded-xl border border-slate-800 overflow-hidden bg-[#101620]">
+          <!-- Toolbar -->
+          <div
+            class="px-4 py-2.5 bg-slate-900/90 border-b border-slate-800/80 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-[11px] text-slate-400">Label Class:</span>
+              <button type="button" data-anno-class="all"
+                class="anno-class-btn active px-2.5 py-1 rounded-md border border-purple-400 bg-purple-500/20 text-purple-300 text-[11px] cursor-pointer transition-all">all</button>
+              <button type="button" data-anno-class="person"
+                class="anno-class-btn px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800/80 text-slate-300 text-[11px] cursor-pointer transition-all">person</button>
+              <button type="button" data-anno-class="car"
+                class="anno-class-btn px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800/80 text-slate-300 text-[11px] cursor-pointer transition-all">car</button>
+              <button type="button" data-anno-class="dog"
+                class="anno-class-btn px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800/80 text-slate-300 text-[11px] cursor-pointer transition-all">dog</button>
+              <span id="anno-hud-status" class="text-[11px] text-purple-300 ml-1 hidden md:inline">Drag on canvas to draw a box</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" id="anno-autotrace-btn"
+                class="px-2.5 py-1 rounded-lg bg-purple-500/15 hover:bg-purple-500/25 border border-purple-400/40 text-purple-300 cursor-pointer transition-all">
+                <i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Auto-Demo
+              </button>
+              <button type="button" id="anno-clear-btn"
+                class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 cursor-pointer transition-all">
+                <i class="fa-solid fa-trash-can mr-1 text-slate-400"></i> Reset
+              </button>
+            </div>
+          </div>
+
+          <canvas id="anno-demo-canvas" width="960" height="370"
+            class="w-full h-auto block select-none cursor-crosshair"></canvas>
+        </div>
+
+        <!-- Bottom Info & Live Dataset Exporter -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+          <div class="lg:col-span-7 p-4 rounded-xl bg-slate-900/55 border border-slate-800/80 flex flex-col justify-between gap-3">
+            <div>
+              <h4 id="anno-info-title" class="font-display font-bold text-sm sm:text-base text-white">
+                2D Bounding Box Annotation
+              </h4>
+              <p id="anno-info-desc" class="text-xs text-slate-300 leading-relaxed mt-1">
+                Encloses each object inside an axis-aligned rectangle defined by (x_min, y_min, width, height). Fast to annotate at scale for object detectors (YOLO, Faster R-CNN), though corners include some background pixels.
+              </p>
+            </div>
+            <div id="anno-metrics-row" class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300">
+                Fit: <span class="text-amber-300">Coarse Rect</span>
+              </span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300">
+                Bg Noise: <span class="text-rose-300">~31%</span>
+              </span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300">
+                Try: <span class="text-cyan-300">Drag on scene to draw &amp; score IoU</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 p-3.5 rounded-xl bg-slate-950/90 border border-slate-800/80 font-mono text-[11px] flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-1">
+                <button type="button" data-anno-fmt="yolo"
+                  class="anno-fmt-btn active px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/40 text-[10px] cursor-pointer">YOLO</button>
+                <button type="button" data-anno-fmt="coco"
+                  class="anno-fmt-btn px-2 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800 text-[10px] cursor-pointer">COCO</button>
+                <button type="button" data-anno-fmt="voc"
+                  class="anno-fmt-btn px-2 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800 text-[10px] cursor-pointer">VOC</button>
+              </div>
+              <button type="button" id="anno-copy-btn"
+                class="px-2 py-0.5 rounded bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 text-[10px] cursor-pointer">
+                <i class="fa-regular fa-copy mr-1"></i>Copy
+              </button>
+            </div>
+            <pre id="anno-export-code" class="text-purple-200/90 leading-relaxed whitespace-pre-wrap overflow-x-auto max-h-28 overflow-y-auto"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Scripts -->
+  <script src="config.js"></script>
+  <script src="script.js?v=20261206"></script>
+</body>
+
+</html>

@@ -1,0 +1,323 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --color-bg: #030712;
+  --color-primary: #00F0FF;
+  --color-secondary: #9D4EDD;
+  --color-accent: #FF007F;
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-bg);
+  color: #f3f4f6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+  box-shadow: 0 0 10px var(--color-primary);
+}
+
+/* Base glowing grid mesh */
+.glow-grid {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 50px 50px;
+  background-position: center;
+}
+
+/* Dynamic Radial Mouse Glow */
+.mouse-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(
+    600px circle at var(--mouse-x) var(--mouse-y),
+    rgba(0, 240, 255, 0.06),
+    rgba(157, 78, 221, 0.06) 40%,
+    transparent 80%
+  );
+  transition: background 0.1s ease;
+}
+
+/* Static background blur bubbles */
+.bg-bubble-1 {
+  position: fixed;
+  top: 10%;
+  left: 5%;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 240, 255, 0.08) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+  z-index: -3;
+  animation: float-slow 20s infinite alternate ease-in-out;
+}
+
+.bg-bubble-2 {
+  position: fixed;
+  bottom: 10%;
+  right: 5%;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(157, 78, 221, 0.08) 0%, transparent 70%);
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: -3;
+  animation: float-slow 25s infinite alternate-reverse ease-in-out;
+}
+
+/* Interactive Card & Glow Hover Effects */
+.hover-card-glow {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hover-card-glow:hover {
+  transform: translateY(-6px) scale(1.01);
+  border-color: rgba(0, 240, 255, 0.4);
+  box-shadow: 
+    0 12px 24px -10px rgba(0, 240, 255, 0.15),
+    0 0 20px -5px rgba(157, 78, 221, 0.15);
+}
+
+/* Shimmer shine animation */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 45%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 55%
+  );
+  transform: rotate(45deg);
+  transition: transform 0.5s ease;
+}
+.btn-shimmer:hover::after {
+  transform: translate(50%, 50%) rotate(45deg);
+}
+
+
+/* Class-based animations */
+@keyframes float-slow {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(90deg); }
+  100% { transform: translateY(0px) rotate(180deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.pulse-glow-effect {
+  animation: pulse-glow 8s infinite ease-in-out;
+}
+
+/* Floating animation for cards/pills */
+@keyframes hover-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: hover-float 4s infinite ease-in-out;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(17, 24, 39, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel:hover {
+  border-color: rgba(0, 240, 255, 0.25);
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.08);
+}
+
+/* Glow Border & Text Underline */
+.glowing-text-hover:hover {
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.6);
+  color: var(--color-primary) !important;
+}
+
+/* Timeline Custom styles */
+.timeline-dot::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+}
+
+/* Typed Text Blinking cursor */
+.typed-cursor {
+  animation: blink 0.8s infinite;
+  color: var(--color-primary);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Slide in animations for items */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-item.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* CSS Grid Line styling for Hero */
+.border-mesh {
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Tab filter active state details */
+.tab-btn.active {
+  background: rgba(0, 240, 255, 0.1);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+}
+
+/* Hide scrollbar on body when modal open */
+body.modal-open {
+  overflow: hidden;
+  padding-right: 8px; /* Prevent layout shift */
+}
+
+/* Smooth Link and Icon animations */
+a, button {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a:hover i, button:hover i {
+  transform: scale(1.1);
+}
+
+/* Stack Tag Interactive Scale & Glow */
+.stack-tag {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stack-tag:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+  border-color: rgba(0, 240, 255, 0.4) !important;
+  color: #00F0FF !important;
+  background-color: rgba(0, 240, 255, 0.05) !important;
+}
+
+/* Specific styling for Lumière Hotel card glow matching others */
+[data-project-id="lumiere-hotel"]:hover {
+  border-color: rgba(245, 158, 11, 0.4) !important;
+  box-shadow: 
+    0 12px 24px -10px rgba(245, 158, 11, 0.15),
+    0 0 20px -5px rgba(245, 158, 11, 0.15) !important;
+}
+
+/* Toast Popup */
+#toast-notification {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Computer Vision Lab Panel & Mode Cards */
+@keyframes cv-panel-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.cv-lab-open {
+  animation: cv-panel-reveal 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cv-mode-btn.active {
+  border-color: rgba(0, 240, 255, 0.85);
+  background: rgba(8, 51, 68, 0.45);
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.16);
+}
+
+.anno-mode-btn.active {
+  border-color: rgba(192, 132, 252, 0.85);
+  background: rgba(59, 7, 100, 0.45);
+  box-shadow: 0 0 20px rgba(157, 78, 221, 0.18);
+}
+
+.cv-scan-overlay {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 240, 255, 0.025) 0px,
+    rgba(0, 240, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  opacity: 0.6;
+}
+
+

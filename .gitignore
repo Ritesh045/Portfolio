@@ -1,0 +1,14 @@
+# Environment variables & local configuration
+config.js
+.env
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS & IDE temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
